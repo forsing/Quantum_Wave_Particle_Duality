@@ -57,9 +57,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -2478,17 +2478,17 @@ Quantum Interference | Exact MAP 7/39
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.561769 | Pogodaka 1.3268
 TEST       | NLL 16.547593 | Pogodaka 1.2630
-NEXT       | 08 11 18 23 26 28 37
+NEXT       | 08 x 18 y 26 z 37
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.584343 | Pogodaka 1.2188
 TEST       | NLL 16.548821 | Pogodaka 1.2361
-NEXT       | 08 11 23 25 28 34 37
+NEXT       | 08 x 23 y 28 z 37
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.598892 | Pogodaka 1.1985
 TEST       | NLL 16.554562 | Pogodaka 1.2595
-NEXT       | 02 07 18 23 29 31 34
+NEXT       | 02 x 18 y 29 z 34
 
 ================================================================
 """
